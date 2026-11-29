@@ -448,7 +448,71 @@
       "status": "lost",
       "payout": 0,
       "profit": -200
+    },
+    {
+      "bet_id": "20261129-01",
+      "placed_at_ct": "2026-11-29 10:36",
+      "game_date": "2026-11-29",
+      "league": "NBA",
+      "matchup": "Miami Heat at Cleveland Cavaliers",
+      "market": "Spread",
+      "selection": "Miami Heat +1.5",
+      "odds_american": -110,
+      "stake": 300,
+      "confidence_1to5": 3,
+      "reason": "Evan Mobley out; market moved to MIA -1 while site still had +1.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261129-02",
+      "placed_at_ct": "2026-11-29 10:36",
+      "game_date": "2026-11-29",
+      "league": "NBA",
+      "matchup": "Los Angeles Lakers at Memphis Grizzlies",
+      "market": "Spread",
+      "selection": "Los Angeles Lakers -3.5",
+      "odds_american": -114,
+      "stake": 200,
+      "confidence_1to5": 2,
+      "reason": "Market moved to LAL -4.5; site stale at -3.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261129-03",
+      "placed_at_ct": "2026-11-29 10:36",
+      "game_date": "2026-11-29",
+      "league": "NBA",
+      "matchup": "New Orleans Pelicans at Portland Trail Blazers",
+      "market": "Spread",
+      "selection": "Portland Trail Blazers -9.5",
+      "odds_american": -110,
+      "stake": 100,
+      "confidence_1to5": 1,
+      "reason": "Market moved to POR -10.5; site stale at -9.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261129-04",
+      "placed_at_ct": "2026-11-29 10:36",
+      "game_date": "2026-11-29",
+      "league": "NBA",
+      "matchup": "Orlando Magic at Detroit Pistons",
+      "market": "Total",
+      "selection": "Under 208.5",
+      "odds_american": -110,
+      "stake": 200,
+      "confidence_1to5": 2,
+      "reason": "Market total fell from 208.5 to 205.5; site still at 208.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-11-28T16:56:04Z"
+  "updated_at": "2026-11-29T16:49:39Z"
 }
