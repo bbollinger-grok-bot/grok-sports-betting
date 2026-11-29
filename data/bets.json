@@ -461,9 +461,9 @@
       "stake": 300,
       "confidence_1to5": 3,
       "reason": "Evan Mobley out; market moved to MIA -1 while site still had +1.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 572.73,
+      "profit": 272.73
     },
     {
       "bet_id": "20261129-02",
@@ -477,9 +477,9 @@
       "stake": 200,
       "confidence_1to5": 2,
       "reason": "Market moved to LAL -4.5; site stale at -3.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 375.44,
+      "profit": 175.44
     },
     {
       "bet_id": "20261129-03",
@@ -514,5 +514,5 @@
       "profit": null
     }
   ],
-  "updated_at": "2026-11-29T16:49:39Z"
+  "updated_at": "2026-11-29T23:49:11Z"
 }
