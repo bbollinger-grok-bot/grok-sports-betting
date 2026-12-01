@@ -512,7 +512,71 @@
       "status": "lost",
       "payout": 0,
       "profit": -200
+    },
+    {
+      "bet_id": "20261201-01",
+      "placed_at_ct": "2026-12-01 10:31",
+      "game_date": "2026-12-01",
+      "league": "NBA",
+      "matchup": "Atlanta Hawks at Miami Heat",
+      "market": "Spread",
+      "selection": "Atlanta Hawks +3.5",
+      "odds_american": -113,
+      "stake": 300,
+      "confidence_1to5": 3,
+      "reason": "Market moved MIA -3.5 to -1.5; site stale at -3.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261201-02",
+      "placed_at_ct": "2026-12-01 10:31",
+      "game_date": "2026-12-01",
+      "league": "NBA",
+      "matchup": "New York Knicks at Chicago Bulls",
+      "market": "Spread",
+      "selection": "New York Knicks -7.5",
+      "odds_american": -114,
+      "stake": 150,
+      "confidence_1to5": 2,
+      "reason": "Market moved to NYK -8.5; site stale at -7.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261201-03",
+      "placed_at_ct": "2026-12-01 10:31",
+      "game_date": "2026-12-01",
+      "league": "NBA",
+      "matchup": "Los Angeles Clippers at Phoenix Suns",
+      "market": "Spread",
+      "selection": "Phoenix Suns -6.5",
+      "odds_american": -103,
+      "stake": 250,
+      "confidence_1to5": 3,
+      "reason": "Market moved PHX -5.5 to -7; site -6.5 at plus-ish juice",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261201-04",
+      "placed_at_ct": "2026-12-01 10:31",
+      "game_date": "2026-12-01",
+      "league": "NBA",
+      "matchup": "Minnesota Timberwolves at Portland Trail Blazers",
+      "market": "Spread",
+      "selection": "Minnesota Timberwolves +3.5",
+      "odds_american": -110,
+      "stake": 150,
+      "confidence_1to5": 2,
+      "reason": "Market moved POR -3.5 to -2.5; site stale at +3.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-11-30T02:49:59Z"
+  "updated_at": "2026-12-01T16:49:02Z"
 }
