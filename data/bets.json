@@ -573,10 +573,10 @@
       "stake": 150,
       "confidence_1to5": 2,
       "reason": "Market moved POR -3.5 to -2.5; site stale at +3.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 286.36,
+      "profit": 136.36
     }
   ],
-  "updated_at": "2026-12-02T03:47:22Z"
+  "updated_at": "2026-12-02T07:52:48Z"
 }
