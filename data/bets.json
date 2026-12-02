@@ -557,9 +557,9 @@
       "stake": 250,
       "confidence_1to5": 3,
       "reason": "Market moved PHX -5.5 to -7; site -6.5 at plus-ish juice",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -250
     },
     {
       "bet_id": "20261201-04",
@@ -576,7 +576,71 @@
       "status": "won",
       "payout": 286.36,
       "profit": 136.36
+    },
+    {
+      "bet_id": "20261202-01",
+      "placed_at_ct": "2026-12-02 10:38",
+      "game_date": "2026-12-02",
+      "league": "NBA",
+      "matchup": "Charlotte Hornets at Boston Celtics",
+      "market": "Total",
+      "selection": "Over 204.5",
+      "odds_american": -110,
+      "stake": 300,
+      "confidence_1to5": 3,
+      "reason": "Site total 204.5 vs market 206.5; 2-point gap",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261202-02",
+      "placed_at_ct": "2026-12-02 10:38",
+      "game_date": "2026-12-02",
+      "league": "NBA",
+      "matchup": "Charlotte Hornets at Boston Celtics",
+      "market": "Spread",
+      "selection": "Charlotte Hornets +13.5",
+      "odds_american": -114,
+      "stake": 200,
+      "confidence_1to5": 2,
+      "reason": "Site Celtics -13.5 vs market -12.5; 1-point gap",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261202-03",
+      "placed_at_ct": "2026-12-02 10:38",
+      "game_date": "2026-12-02",
+      "league": "NBA",
+      "matchup": "Orlando Magic at Dallas Mavericks",
+      "market": "Total",
+      "selection": "Under 220.5",
+      "odds_american": -106,
+      "stake": 300,
+      "confidence_1to5": 3,
+      "reason": "Site total 220.5 vs market 218.5; 2-point gap",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261202-04",
+      "placed_at_ct": "2026-12-02 10:38",
+      "game_date": "2026-12-02",
+      "league": "NBA",
+      "matchup": "Brooklyn Nets at Oklahoma City Thunder",
+      "market": "Total",
+      "selection": "Under 222.5",
+      "odds_american": -106,
+      "stake": 200,
+      "confidence_1to5": 2,
+      "reason": "Site total 222.5 vs market 221.5; 1-point gap",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-02T07:52:48Z"
+  "updated_at": "2026-12-02T16:50:23Z"
 }
