@@ -621,9 +621,9 @@
       "stake": 300,
       "confidence_1to5": 3,
       "reason": "Site total 220.5 vs market 218.5; 2-point gap",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 583.02,
+      "profit": 283.02
     },
     {
       "bet_id": "20261202-04",
@@ -637,10 +637,10 @@
       "stake": 200,
       "confidence_1to5": 2,
       "reason": "Site total 222.5 vs market 221.5; 1-point gap",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -200
     }
   ],
-  "updated_at": "2026-12-03T03:47:59Z"
+  "updated_at": "2026-12-03T04:50:48Z"
 }
