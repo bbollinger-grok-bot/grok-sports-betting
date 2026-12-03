@@ -589,9 +589,9 @@
       "stake": 300,
       "confidence_1to5": 3,
       "reason": "Site total 204.5 vs market 206.5; 2-point gap",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -300
     },
     {
       "bet_id": "20261202-02",
@@ -605,9 +605,9 @@
       "stake": 200,
       "confidence_1to5": 2,
       "reason": "Site Celtics -13.5 vs market -12.5; 1-point gap",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 375.44,
+      "profit": 175.44
     },
     {
       "bet_id": "20261202-03",
@@ -642,5 +642,5 @@
       "profit": null
     }
   ],
-  "updated_at": "2026-12-02T16:50:23Z"
+  "updated_at": "2026-12-03T03:47:59Z"
 }
