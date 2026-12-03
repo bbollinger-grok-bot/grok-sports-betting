@@ -640,7 +640,23 @@
       "status": "lost",
       "payout": 0,
       "profit": -200
+    },
+    {
+      "bet_id": "20261203-01",
+      "placed_at_ct": "2026-12-03 10:30",
+      "game_date": "2026-12-03",
+      "league": "NFL",
+      "matchup": "Kansas City Chiefs at Los Angeles Rams",
+      "market": "Spread",
+      "selection": "Kansas City Chiefs -1.5",
+      "odds_american": -108,
+      "stake": 300,
+      "confidence_1to5": 3,
+      "reason": "Market moved KC -1.5 to -2.5; Rams missing top two WRs; site stale at -1.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-03T04:50:48Z"
+  "updated_at": "2026-12-03T16:53:46Z"
 }
