@@ -653,10 +653,10 @@
       "stake": 300,
       "confidence_1to5": 3,
       "reason": "Market moved KC -1.5 to -2.5; Rams missing top two WRs; site stale at -1.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 577.78,
+      "profit": 277.78
     }
   ],
-  "updated_at": "2026-12-03T16:53:46Z"
+  "updated_at": "2026-12-04T04:48:21Z"
 }
