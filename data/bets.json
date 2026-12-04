@@ -656,7 +656,23 @@
       "status": "won",
       "payout": 577.78,
       "profit": 277.78
+    },
+    {
+      "bet_id": "20261204-01",
+      "placed_at_ct": "2026-12-04 10:33",
+      "game_date": "2026-12-04",
+      "league": "NBA",
+      "matchup": "San Antonio Spurs at Dallas Mavericks",
+      "market": "Total",
+      "selection": "Over 222.5",
+      "odds_american": -112,
+      "stake": 300,
+      "confidence_1to5": 3,
+      "reason": "Market total moved 221.5 to 224-224.5; site stale at 222.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-04T04:48:21Z"
+  "updated_at": "2026-12-04T16:51:58Z"
 }
