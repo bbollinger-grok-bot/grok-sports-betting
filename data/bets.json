@@ -672,7 +672,39 @@
       "status": "won",
       "payout": 567.86,
       "profit": 267.86
+    },
+    {
+      "bet_id": "20261205-01",
+      "placed_at_ct": "2026-12-05 10:35",
+      "game_date": "2026-12-05",
+      "league": "NBA",
+      "matchup": "Boston Celtics at Detroit Pistons",
+      "market": "Spread",
+      "selection": "Boston Celtics -4.5",
+      "odds_american": -112,
+      "stake": 150,
+      "confidence_1to5": 2,
+      "reason": "Market moved BOS -2.5 to -5.5; Cunningham and Duren out; site 1 point stale",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261205-02",
+      "placed_at_ct": "2026-12-05 10:35",
+      "game_date": "2026-12-05",
+      "league": "NCAAF",
+      "matchup": "Texas Longhorns vs Georgia Bulldogs",
+      "market": "Spread",
+      "selection": "Georgia Bulldogs -7.5",
+      "odds_american": -115,
+      "stake": 100,
+      "confidence_1to5": 1,
+      "reason": "Market moved UGA -7.5 to -8.5; site still -7.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-05T05:48:12Z"
+  "updated_at": "2026-12-05T16:51:01Z"
 }
