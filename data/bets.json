@@ -694,17 +694,49 @@
       "placed_at_ct": "2026-12-05 10:35",
       "game_date": "2026-12-05",
       "league": "NCAAF",
-      "matchup": "Texas Longhorns vs Georgia Bulldogs",
+      "matchup": "Texas Longhorns at Georgia Bulldogs",
       "market": "Spread",
       "selection": "Georgia Bulldogs -7.5",
       "odds_american": -115,
       "stake": 100,
       "confidence_1to5": 1,
       "reason": "Market moved UGA -7.5 to -8.5; site still -7.5",
+      "status": "won",
+      "payout": 186.96,
+      "profit": 86.96
+    },
+    {
+      "bet_id": "20261206-01",
+      "placed_at_ct": "2026-12-06 10:32",
+      "game_date": "2026-12-06",
+      "league": "NFL",
+      "matchup": "Jacksonville Jaguars at Chicago Bears",
+      "market": "Total",
+      "selection": "Under 43.5",
+      "odds_american": -114,
+      "stake": 200,
+      "confidence_1to5": 3,
+      "reason": "Market total dropped 50.5 to 42.5; site stale at 43.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261206-02",
+      "placed_at_ct": "2026-12-06 10:32",
+      "game_date": "2026-12-06",
+      "league": "NFL",
+      "matchup": "Washington Commanders at Tennessee Titans",
+      "market": "Total",
+      "selection": "Under 42.5",
+      "odds_american": -109,
+      "stake": 150,
+      "confidence_1to5": 2,
+      "reason": "Market total dropped 47.5 to 41.5; site stale at 42.5",
       "status": "open",
       "payout": null,
       "profit": null
     }
   ],
-  "updated_at": "2026-12-06T03:55:33Z"
+  "updated_at": "2026-12-06T16:46:22Z"
 }
