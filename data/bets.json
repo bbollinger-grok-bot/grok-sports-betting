@@ -717,9 +717,9 @@
       "stake": 200,
       "confidence_1to5": 3,
       "reason": "Market total dropped 50.5 to 42.5; site stale at 43.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 375.44,
+      "profit": 175.44
     },
     {
       "bet_id": "20261206-02",
@@ -733,10 +733,10 @@
       "stake": 150,
       "confidence_1to5": 2,
       "reason": "Market total dropped 47.5 to 41.5; site stale at 42.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -150
     }
   ],
-  "updated_at": "2026-12-06T16:46:22Z"
+  "updated_at": "2026-12-06T21:53:12Z"
 }
