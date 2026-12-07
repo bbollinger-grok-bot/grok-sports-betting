@@ -736,7 +736,55 @@
       "status": "lost",
       "payout": 0,
       "profit": -150
+    },
+    {
+      "bet_id": "20261207-01",
+      "placed_at_ct": "2026-12-07 10:38",
+      "game_date": "2026-12-07",
+      "league": "NBA",
+      "matchup": "Charlotte Hornets at Toronto Raptors",
+      "market": "Total",
+      "selection": "Under 210.5",
+      "odds_american": -114,
+      "stake": 150,
+      "confidence_1to5": 2,
+      "reason": "Market total moved 209.5 to 208.5; site 2 points high at 210.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261207-02",
+      "placed_at_ct": "2026-12-07 10:38",
+      "game_date": "2026-12-07",
+      "league": "NBA",
+      "matchup": "Brooklyn Nets at Chicago Bulls",
+      "market": "Total",
+      "selection": "Under 232.5",
+      "odds_american": -106,
+      "stake": 200,
+      "confidence_1to5": 3,
+      "reason": "Market total moved 232.5 to 230.5; site stale at 232.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261207-03",
+      "placed_at_ct": "2026-12-07 10:38",
+      "game_date": "2026-12-07",
+      "league": "NBA",
+      "matchup": "Golden State Warriors at New Orleans Pelicans",
+      "market": "Total",
+      "selection": "Over 228.5",
+      "odds_american": -110,
+      "stake": 250,
+      "confidence_1to5": 3,
+      "reason": "Market total moved 228.5 to 231.5; site stale at 228.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-06T21:53:12Z"
+  "updated_at": "2026-12-07T16:51:13Z"
 }
