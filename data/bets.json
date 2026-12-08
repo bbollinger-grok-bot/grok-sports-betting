@@ -749,9 +749,9 @@
       "stake": 150,
       "confidence_1to5": 2,
       "reason": "Market total moved 209.5 to 208.5; site 2 points high at 210.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -150
     },
     {
       "bet_id": "20261207-02",
@@ -765,9 +765,9 @@
       "stake": 200,
       "confidence_1to5": 3,
       "reason": "Market total moved 232.5 to 230.5; site stale at 232.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 388.68,
+      "profit": 188.68
     },
     {
       "bet_id": "20261207-03",
@@ -786,5 +786,5 @@
       "profit": null
     }
   ],
-  "updated_at": "2026-12-07T16:51:13Z"
+  "updated_at": "2026-12-08T03:56:01Z"
 }
