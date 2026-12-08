@@ -784,7 +784,23 @@
       "status": "won",
       "payout": 477.27,
       "profit": 227.27
+    },
+    {
+      "bet_id": "20261208-01",
+      "placed_at_ct": "2026-12-08 10:31",
+      "game_date": "2026-12-08",
+      "league": "NBA",
+      "matchup": "Boston Celtics at Atlanta Hawks",
+      "market": "Spread",
+      "selection": "Boston Celtics -4.5",
+      "odds_american": -108,
+      "stake": 300,
+      "confidence_1to5": 3,
+      "reason": "Market moved BOS -3.5/-4.5 to -5.5; Hawks missing five players; site stale at -4.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-08T04:46:34Z"
+  "updated_at": "2026-12-08T16:48:13Z"
 }
