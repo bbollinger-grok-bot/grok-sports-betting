@@ -813,10 +813,26 @@
       "stake": 150,
       "confidence_1to5": 2,
       "reason": "Market moved 76ers -5.5 to -4.5; site still had Pistons +5.5",
+      "status": "won",
+      "payout": 283.93,
+      "profit": 133.93
+    },
+    {
+      "bet_id": "20261211-01",
+      "placed_at_ct": "2026-12-11 10:38",
+      "game_date": "2026-12-11",
+      "league": "NBA",
+      "matchup": "San Antonio Spurs at Boston Celtics",
+      "market": "total",
+      "selection": "Over 211.5",
+      "odds_american": -110,
+      "stake": 250,
+      "confidence_1to5": 3,
+      "reason": "Market total moved 211 to 214-214.5; site still had 211.5",
       "status": "open",
       "payout": null,
       "profit": null
     }
   ],
-  "updated_at": "2026-12-10T16:49:31Z"
+  "updated_at": "2026-12-11T16:53:39Z"
 }
