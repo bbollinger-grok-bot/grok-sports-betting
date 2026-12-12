@@ -829,10 +829,10 @@
       "stake": 250,
       "confidence_1to5": 3,
       "reason": "Market total moved 211 to 214-214.5; site still had 211.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -250
     }
   ],
-  "updated_at": "2026-12-11T16:53:39Z"
+  "updated_at": "2026-12-12T04:55:45Z"
 }
