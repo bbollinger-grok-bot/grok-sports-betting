@@ -845,9 +845,9 @@
       "stake": 300,
       "confidence_1to5": 3,
       "reason": "Market total jumped 231.5 to 235.5-236.5; site still 231.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 567.86,
+      "profit": 267.86
     },
     {
       "bet_id": "20261212-02",
@@ -861,9 +861,9 @@
       "stake": 250,
       "confidence_1to5": 3,
       "reason": "Market 220.5 to 216.5 with Edwards out and Kennard doubtful; site 219.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -250
     },
     {
       "bet_id": "20261212-03",
@@ -941,10 +941,10 @@
       "stake": 100,
       "confidence_1to5": 2,
       "reason": "Sharp move COL -162 to -142; site still COL -155 so WSH +130 is value",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 230,
+      "profit": 130
     }
   ],
-  "updated_at": "2026-12-13T04:55:28Z"
+  "updated_at": "2026-12-13T05:50:59Z"
 }
