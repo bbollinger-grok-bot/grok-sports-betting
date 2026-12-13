@@ -893,9 +893,9 @@
       "stake": 150,
       "confidence_1to5": 2,
       "reason": "Market PHI -3.5 to -2.5 with Brown out; site still +3.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 281.58,
+      "profit": 131.58
     },
     {
       "bet_id": "20261212-05",
@@ -909,9 +909,9 @@
       "stake": 150,
       "confidence_1to5": 2,
       "reason": "Market 216.5 to 213.5 with injuries both sides; site 215.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -150
     },
     {
       "bet_id": "20261212-06",
@@ -925,9 +925,9 @@
       "stake": 100,
       "confidence_1to5": 2,
       "reason": "Sharp move VGK -162 to -135; site still VGK -155 so TOR +130 is value",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 230,
+      "profit": 130
     },
     {
       "bet_id": "20261212-07",
@@ -946,5 +946,5 @@
       "profit": null
     }
   ],
-  "updated_at": "2026-12-12T16:46:19Z"
+  "updated_at": "2026-12-13T03:55:56Z"
 }
