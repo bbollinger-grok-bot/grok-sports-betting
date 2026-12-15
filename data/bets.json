@@ -960,7 +960,39 @@
       "status": "won",
       "payout": 286.36,
       "profit": 136.36
+    },
+    {
+      "bet_id": "20261215-01",
+      "placed_at_ct": "2026-12-15 10:30",
+      "game_date": "2026-12-15",
+      "league": "NBA",
+      "matchup": "San Antonio Spurs at Cleveland Cavaliers",
+      "market": "total",
+      "selection": "Under 227.5",
+      "odds_american": -110,
+      "stake": 200,
+      "confidence_1to5": 2,
+      "reason": "Market total fell 227.5 to 225.5 with no injury news; site still at 227.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261215-02",
+      "placed_at_ct": "2026-12-15 10:30",
+      "game_date": "2026-12-15",
+      "league": "NHL",
+      "matchup": "Florida Panthers at Boston Bruins",
+      "market": "moneyline",
+      "selection": "Florida Panthers ML",
+      "odds_american": 102,
+      "stake": 200,
+      "confidence_1to5": 2,
+      "reason": "Market flipped to FLA -115 from BOS -122; site still has FLA +102",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-15T04:48:58Z"
+  "updated_at": "2026-12-15T16:54:34Z"
 }
