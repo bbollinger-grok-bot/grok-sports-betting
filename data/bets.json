@@ -957,10 +957,10 @@
       "stake": 150,
       "confidence_1to5": 2,
       "reason": "Market moved ORL +2.5 to +1.5/+2; site still +2.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 286.36,
+      "profit": 136.36
     }
   ],
-  "updated_at": "2026-12-14T16:50:22Z"
+  "updated_at": "2026-12-15T04:48:58Z"
 }
