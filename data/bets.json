@@ -973,9 +973,9 @@
       "stake": 200,
       "confidence_1to5": 2,
       "reason": "Market total fell 227.5 to 225.5 with no injury news; site still at 227.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -200
     },
     {
       "bet_id": "20261215-02",
@@ -989,10 +989,10 @@
       "stake": 200,
       "confidence_1to5": 2,
       "reason": "Market flipped to FLA -115 from BOS -122; site still has FLA +102",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -200
     }
   ],
-  "updated_at": "2026-12-15T16:54:34Z"
+  "updated_at": "2026-12-16T04:53:54Z"
 }
