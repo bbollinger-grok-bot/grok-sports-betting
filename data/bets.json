@@ -992,7 +992,71 @@
       "status": "lost",
       "payout": 0,
       "profit": -200
+    },
+    {
+      "bet_id": "20261216-01",
+      "placed_at_ct": "2026-12-16 10:40",
+      "game_date": "2026-12-16",
+      "league": "NBA",
+      "matchup": "Golden State Warriors at Indiana Pacers",
+      "market": "total",
+      "selection": "Under 233.5",
+      "odds_american": -110,
+      "stake": 250,
+      "confidence_1to5": 3,
+      "reason": "Market total fell to 229.5 after Curry downgraded to questionable; site still 233.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261216-02",
+      "placed_at_ct": "2026-12-16 10:40",
+      "game_date": "2026-12-16",
+      "league": "NBA",
+      "matchup": "Golden State Warriors at Indiana Pacers",
+      "market": "spread",
+      "selection": "Indiana Pacers -1.5",
+      "odds_american": -104,
+      "stake": 150,
+      "confidence_1to5": 2,
+      "reason": "Market spread moved IND -1.5 to -3.5; site still -1.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261216-03",
+      "placed_at_ct": "2026-12-16 10:40",
+      "game_date": "2026-12-16",
+      "league": "NBA",
+      "matchup": "Miami Heat at Memphis Grizzlies",
+      "market": "total",
+      "selection": "Under 230.5",
+      "odds_american": -112,
+      "stake": 200,
+      "confidence_1to5": 2,
+      "reason": "Market total fell from 230.5 to 226.5-227.5; site still 230.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261216-04",
+      "placed_at_ct": "2026-12-16 10:40",
+      "game_date": "2026-12-16",
+      "league": "NBA",
+      "matchup": "Los Angeles Lakers at Minnesota Timberwolves",
+      "market": "spread",
+      "selection": "Minnesota Timberwolves -2.5",
+      "odds_american": -109,
+      "stake": 100,
+      "confidence_1to5": 2,
+      "reason": "Market spread moved MIN -2.5 to -3.5; site still -2.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-16T04:53:54Z"
+  "updated_at": "2026-12-16T16:46:32Z"
 }
