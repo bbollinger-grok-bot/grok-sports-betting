@@ -1056,7 +1056,55 @@
       "status": "lost",
       "payout": 0,
       "profit": -100
+    },
+    {
+      "bet_id": "20261217-01",
+      "placed_at_ct": "2026-12-17 10:35",
+      "game_date": "2026-12-17",
+      "league": "NBA",
+      "matchup": "Dallas Mavericks at Philadelphia 76ers",
+      "market": "spread",
+      "selection": "Philadelphia 76ers -5.5",
+      "odds_american": -110,
+      "stake": 300,
+      "confidence_1to5": 3,
+      "reason": "Market moved 76ers -5.5 to -8.5 with Dallas on a back-to-back and Lively/Washington out; site still -5.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261217-02",
+      "placed_at_ct": "2026-12-17 10:35",
+      "game_date": "2026-12-17",
+      "league": "NBA",
+      "matchup": "Atlanta Hawks at Denver Nuggets",
+      "market": "spread",
+      "selection": "Atlanta Hawks +7.5",
+      "odds_american": -114,
+      "stake": 250,
+      "confidence_1to5": 3,
+      "reason": "Market moved Nuggets -7.5 to -4.5; site still has Hawks +7.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261217-03",
+      "placed_at_ct": "2026-12-17 10:35",
+      "game_date": "2026-12-17",
+      "league": "NHL",
+      "matchup": "Seattle Kraken at Columbus Blue Jackets",
+      "market": "moneyline",
+      "selection": "Columbus Blue Jackets ML",
+      "odds_american": -170,
+      "stake": 100,
+      "confidence_1to5": 2,
+      "reason": "Market moved Blue Jackets -170 to -192; site still -170",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-17T05:48:38Z"
+  "updated_at": "2026-12-17T16:53:34Z"
 }
