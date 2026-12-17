@@ -1037,9 +1037,9 @@
       "stake": 200,
       "confidence_1to5": 2,
       "reason": "Market total fell from 230.5 to 226.5-227.5; site still 230.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 378.57,
+      "profit": 178.57
     },
     {
       "bet_id": "20261216-04",
@@ -1058,5 +1058,5 @@
       "profit": null
     }
   ],
-  "updated_at": "2026-12-17T02:46:10Z"
+  "updated_at": "2026-12-17T04:50:13Z"
 }
