@@ -1053,10 +1053,10 @@
       "stake": 100,
       "confidence_1to5": 2,
       "reason": "Market spread moved MIN -2.5 to -3.5; site still -2.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -100
     }
   ],
-  "updated_at": "2026-12-17T04:50:13Z"
+  "updated_at": "2026-12-17T05:48:38Z"
 }
