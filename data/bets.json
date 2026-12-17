@@ -1005,9 +1005,9 @@
       "stake": 250,
       "confidence_1to5": 3,
       "reason": "Market total fell to 229.5 after Curry downgraded to questionable; site still 233.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -250
     },
     {
       "bet_id": "20261216-02",
@@ -1021,9 +1021,9 @@
       "stake": 150,
       "confidence_1to5": 2,
       "reason": "Market spread moved IND -1.5 to -3.5; site still -1.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 294.23,
+      "profit": 144.23
     },
     {
       "bet_id": "20261216-03",
@@ -1058,5 +1058,5 @@
       "profit": null
     }
   ],
-  "updated_at": "2026-12-16T16:46:32Z"
+  "updated_at": "2026-12-17T02:46:10Z"
 }
