@@ -1101,10 +1101,10 @@
       "stake": 100,
       "confidence_1to5": 2,
       "reason": "Market moved Blue Jackets -170 to -192; site still -170",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 158.82,
+      "profit": 58.82
     }
   ],
-  "updated_at": "2026-12-18T02:49:03Z"
+  "updated_at": "2026-12-18T03:54:18Z"
 }
