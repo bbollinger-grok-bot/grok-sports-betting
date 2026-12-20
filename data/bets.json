@@ -1213,10 +1213,10 @@
       "stake": 100,
       "confidence_1to5": 1,
       "reason": "Market moved Eagles +350 to +538 toward Seattle; site had Eagles +474 and Seahawks -650, only partly behind the market and at a very expensive price",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 115.38,
+      "profit": 15.38
     }
   ],
-  "updated_at": "2026-12-19T16:48:26Z"
+  "updated_at": "2026-12-20T02:50:59Z"
 }
