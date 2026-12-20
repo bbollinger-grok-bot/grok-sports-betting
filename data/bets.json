@@ -1216,7 +1216,23 @@
       "status": "won",
       "payout": 115.38,
       "profit": 15.38
+    },
+    {
+      "bet_id": "20261220-01",
+      "placed_at_ct": "2026-12-20 10:30",
+      "game_date": "2026-12-20",
+      "league": "NBA",
+      "matchup": "Houston Rockets at Toronto Raptors",
+      "market": "total",
+      "selection": "Over 221.5",
+      "odds_american": -110,
+      "stake": 100,
+      "confidence_1to5": 2,
+      "reason": "Market total rose from 221.5 to 223.5; site still 221.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-20T02:50:59Z"
+  "updated_at": "2026-12-20T16:50:59Z"
 }
