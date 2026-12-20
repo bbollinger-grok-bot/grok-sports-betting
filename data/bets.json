@@ -1229,10 +1229,10 @@
       "stake": 100,
       "confidence_1to5": 2,
       "reason": "Market total rose from 221.5 to 223.5; site still 221.5",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -100
     }
   ],
-  "updated_at": "2026-12-20T16:50:59Z"
+  "updated_at": "2026-12-20T23:54:23Z"
 }
