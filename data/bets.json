@@ -1232,7 +1232,23 @@
       "status": "lost",
       "payout": 0,
       "profit": -100
+    },
+    {
+      "bet_id": "20261221-01",
+      "placed_at_ct": "2026-12-21 10:35",
+      "game_date": "2026-12-21",
+      "league": "NBA",
+      "matchup": "Philadelphia 76ers at Charlotte Hornets",
+      "market": "total",
+      "selection": "Over 210.5",
+      "odds_american": -110,
+      "stake": 250,
+      "confidence_1to5": 3,
+      "reason": "Market total rose from 210.5 to 214.5; site still 210.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-20T23:54:23Z"
+  "updated_at": "2026-12-21T16:47:51Z"
 }
