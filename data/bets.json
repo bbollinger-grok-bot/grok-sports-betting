@@ -1248,7 +1248,39 @@
       "status": "lost",
       "payout": 0,
       "profit": -250
+    },
+    {
+      "bet_id": "20261223-01",
+      "placed_at_ct": "2026-12-23 10:37",
+      "game_date": "2026-12-23",
+      "league": "NBA",
+      "matchup": "Utah Jazz at New York Knicks",
+      "market": "total",
+      "selection": "Over 222.5",
+      "odds_american": -108,
+      "stake": 250,
+      "confidence_1to5": 3,
+      "reason": "Market total rose from 221.5 to 224.5; site still 222.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261223-02",
+      "placed_at_ct": "2026-12-23 10:37",
+      "game_date": "2026-12-23",
+      "league": "NBA",
+      "matchup": "Portland Trail Blazers at Boston Celtics",
+      "market": "total",
+      "selection": "Under 217.5",
+      "odds_american": -110,
+      "stake": 150,
+      "confidence_1to5": 2,
+      "reason": "Market total fell from 217.5 to 215.5; site still 217.5",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-22T06:49:29Z"
+  "updated_at": "2026-12-23T16:49:18Z"
 }
