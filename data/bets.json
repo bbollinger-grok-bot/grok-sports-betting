@@ -1280,7 +1280,23 @@
       "status": "won",
       "payout": 286.36,
       "profit": 136.36
+    },
+    {
+      "bet_id": "20261225-01",
+      "placed_at_ct": "2026-12-25 10:31",
+      "game_date": "2026-12-25",
+      "league": "NBA",
+      "matchup": "San Antonio Spurs at New York Knicks",
+      "market": "Total",
+      "selection": "Under 213.5",
+      "odds_american": -110,
+      "stake": 250,
+      "confidence_1to5": 3,
+      "reason": "Site total 213.5 (-110) sits 1-2 pts above live market (211.5 DK, 212.5 consensus, FD U213.5 -118); SAS 1-8 Under run and Fox/Keldon out.",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-24T03:47:56Z"
+  "updated_at": "2026-12-25T16:53:36Z"
 }
