@@ -1293,10 +1293,10 @@
       "stake": 250,
       "confidence_1to5": 3,
       "reason": "Site total 213.5 (-110) sits 1-2 pts above live market (211.5 DK, 212.5 consensus, FD U213.5 -118); SAS 1-8 Under run and Fox/Keldon out.",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 477.27,
+      "profit": 227.27
     }
   ],
-  "updated_at": "2026-12-25T16:53:36Z"
+  "updated_at": "2026-12-25T20:50:21Z"
 }
