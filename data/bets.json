@@ -1309,9 +1309,9 @@
       "stake": 200,
       "confidence_1to5": 3,
       "reason": "Site still had Virginia +2.5 (-105) while live market moved to Virginia -1 / pick'em (DK ML UVA -108 / NW -112).",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -200
     },
     {
       "bet_id": "20261226-02",
@@ -1325,9 +1325,9 @@
       "stake": 200,
       "confidence_1to5": 3,
       "reason": "Site total 42.5 (-112) sits 2-3 pts below live market (44.5-45.5) ahead of Pinstripe Bowl kickoff.",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -200
     },
     {
       "bet_id": "20261226-03",
@@ -1346,5 +1346,5 @@
       "profit": null
     }
   ],
-  "updated_at": "2026-12-26T16:54:37Z"
+  "updated_at": "2026-12-26T20:48:40Z"
 }
