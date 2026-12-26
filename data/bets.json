@@ -1341,10 +1341,10 @@
       "stake": 250,
       "confidence_1to5": 3,
       "reason": "Site still had JMU -6 (-112) while live market jumped to JMU -8 to -9.5 (crossing key number 7).",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 473.21,
+      "profit": 223.21
     }
   ],
-  "updated_at": "2026-12-26T20:48:40Z"
+  "updated_at": "2026-12-26T23:46:35Z"
 }
