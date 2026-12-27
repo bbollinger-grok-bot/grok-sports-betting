@@ -1344,7 +1344,71 @@
       "status": "won",
       "payout": 473.21,
       "profit": 223.21
+    },
+    {
+      "bet_id": "20261227-01",
+      "placed_at_ct": "2026-12-27 10:35",
+      "game_date": "2026-12-27",
+      "league": "NBA",
+      "matchup": "Oklahoma City Thunder at Houston Rockets",
+      "market": "Spread",
+      "selection": "Houston Rockets -14.5",
+      "odds_american": -109,
+      "stake": 250,
+      "confidence_1to5": 3,
+      "reason": "Site still had Rockets -14.5 (-109) while live market is -16.5 with 9 Thunder players out (SGA, Holmgren, Jalen Williams, Hartenstein, Caruso).",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261227-02",
+      "placed_at_ct": "2026-12-27 10:35",
+      "game_date": "2026-12-27",
+      "league": "NBA",
+      "matchup": "Minnesota Timberwolves at Golden State Warriors",
+      "market": "Total",
+      "selection": "Over 223.5",
+      "odds_american": -110,
+      "stake": 250,
+      "confidence_1to5": 3,
+      "reason": "Site total 223.5 (-110) sits 5 points below live market (228.5).",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261227-03",
+      "placed_at_ct": "2026-12-27 10:35",
+      "game_date": "2026-12-27",
+      "league": "NBA",
+      "matchup": "Atlanta Hawks at San Antonio Spurs",
+      "market": "Total",
+      "selection": "Over 218.5",
+      "odds_american": -110,
+      "stake": 200,
+      "confidence_1to5": 3,
+      "reason": "Site total 218.5 (-110) sits 3 points below live market (221.5).",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261227-04",
+      "placed_at_ct": "2026-12-27 10:35",
+      "game_date": "2026-12-27",
+      "league": "NBA",
+      "matchup": "Indiana Pacers at Denver Nuggets",
+      "market": "Total",
+      "selection": "Over 230.5",
+      "odds_american": -110,
+      "stake": 150,
+      "confidence_1to5": 2,
+      "reason": "Site total 230.5 (-110) sits 2 points below live market (232.5).",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-26T23:46:35Z"
+  "updated_at": "2026-12-27T16:55:32Z"
 }
