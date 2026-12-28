@@ -1405,10 +1405,10 @@
       "stake": 150,
       "confidence_1to5": 2,
       "reason": "Site total 230.5 (-110) sits 2 points below live market (232.5).",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -150
     }
   ],
-  "updated_at": "2026-12-28T02:54:23Z"
+  "updated_at": "2026-12-28T03:54:44Z"
 }
