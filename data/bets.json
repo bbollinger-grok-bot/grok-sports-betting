@@ -1421,9 +1421,9 @@
       "stake": 250,
       "confidence_1to5": 3,
       "reason": "Site still had Lions -6 (-111) while live consensus moved to Lions -7 across major books (best live price -6.5 -115/-120); Giants missing top three cornerbacks.",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 475.23,
+      "profit": 225.23
     },
     {
       "bet_id": "20261228-02",
@@ -1458,5 +1458,5 @@
       "profit": -150
     }
   ],
-  "updated_at": "2026-12-29T03:52:03Z"
+  "updated_at": "2026-12-29T04:50:01Z"
 }
