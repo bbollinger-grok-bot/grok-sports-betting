@@ -1437,9 +1437,9 @@
       "stake": 200,
       "confidence_1to5": 3,
       "reason": "Site had Pelicans ML +195 while live market moved to +146 to +165 across books (+30 to +45 cents stale value).",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -200
     },
     {
       "bet_id": "20261228-03",
@@ -1453,10 +1453,10 @@
       "stake": 150,
       "confidence_1to5": 2,
       "reason": "Site had Pelicans +5.5 (-103) while live market is +4.5 (-108 to -115), giving a full point and better price.",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -150
     }
   ],
-  "updated_at": "2026-12-28T16:54:57Z"
+  "updated_at": "2026-12-29T03:52:03Z"
 }
