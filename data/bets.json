@@ -1533,10 +1533,10 @@
       "stake": 150,
       "confidence_1to5": 2,
       "reason": "Site had Trail Blazers -6.5 (-102) while live Pinnacle is Portland -8.5 (-101), a full 2-point stale line.",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 297.06,
+      "profit": 147.06
     }
   ],
-  "updated_at": "2026-12-30T03:52:16Z"
+  "updated_at": "2026-12-30T05:52:53Z"
 }
