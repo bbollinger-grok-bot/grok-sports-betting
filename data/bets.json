@@ -1501,9 +1501,9 @@
       "stake": 200,
       "confidence_1to5": 3,
       "reason": "Site total 231.5 (-110) sits 2 to 2.5 points below live market (Pinnacle 234, DK/FD 233.5).",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -200
     },
     {
       "bet_id": "20261229-04",
@@ -1517,9 +1517,9 @@
       "stake": 150,
       "confidence_1to5": 2,
       "reason": "Site had Grizzlies +5.5 (-110) while live Pinnacle is +3.5 (DK/FD +4.5) with Victor Wembanyama questionable.",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "lost",
+      "payout": 0,
+      "profit": -150
     },
     {
       "bet_id": "20261229-05",
@@ -1538,5 +1538,5 @@
       "profit": null
     }
   ],
-  "updated_at": "2026-12-30T02:46:49Z"
+  "updated_at": "2026-12-30T03:52:16Z"
 }
