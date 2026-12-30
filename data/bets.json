@@ -1469,9 +1469,9 @@
       "stake": 250,
       "confidence_1to5": 3,
       "reason": "Site still had Auburn -10.5 (-115) while live market steamed to Auburn -12.5 to -14.0 for Wednesday's Gator Bowl.",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 467.39,
+      "profit": 217.39
     },
     {
       "bet_id": "20261229-02",
@@ -1538,5 +1538,5 @@
       "profit": 147.06
     }
   ],
-  "updated_at": "2026-12-30T05:52:53Z"
+  "updated_at": "2026-12-30T20:50:46Z"
 }
