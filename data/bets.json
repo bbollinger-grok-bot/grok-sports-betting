@@ -1549,9 +1549,9 @@
       "stake": 250,
       "confidence_1to5": 3,
       "reason": "Site total 209.5 sat 3 pts above live market 206.5 (down 2); Fox, Keldon Johnson, Knueppel and Coby White out.",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 477.27,
+      "profit": 227.27
     },
     {
       "bet_id": "20261231-02",
@@ -1570,5 +1570,5 @@
       "profit": null
     }
   ],
-  "updated_at": "2026-12-31T16:53:11Z"
+  "updated_at": "2026-12-31T20:46:57Z"
 }
