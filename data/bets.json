@@ -1536,7 +1536,39 @@
       "status": "won",
       "payout": 297.06,
       "profit": 147.06
+    },
+    {
+      "bet_id": "20261231-01",
+      "placed_at_ct": "2026-12-31 10:37",
+      "game_date": "2026-12-31",
+      "league": "NBA",
+      "matchup": "San Antonio Spurs at Charlotte Hornets",
+      "market": "Total",
+      "selection": "Under 209.5",
+      "odds_american": -110,
+      "stake": 250,
+      "confidence_1to5": 3,
+      "reason": "Site total 209.5 sat 3 pts above live market 206.5 (down 2); Fox, Keldon Johnson, Knueppel and Coby White out.",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20261231-02",
+      "placed_at_ct": "2026-12-31 10:37",
+      "game_date": "2026-12-31",
+      "league": "NBA",
+      "matchup": "Denver Nuggets at Minnesota Timberwolves",
+      "market": "Total",
+      "selection": "Over 229.5",
+      "odds_american": -106,
+      "stake": 150,
+      "confidence_1to5": 2,
+      "reason": "Site total 229.5 sat 2 pts below live market 231.5 (up 1).",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2026-12-30T20:50:46Z"
+  "updated_at": "2026-12-31T16:53:11Z"
 }
