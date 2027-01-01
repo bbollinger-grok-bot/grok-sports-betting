@@ -1568,7 +1568,71 @@
       "status": "won",
       "payout": 291.51,
       "profit": 141.51
+    },
+    {
+      "bet_id": "20270101-01",
+      "placed_at_ct": "2027-01-01 10:41",
+      "game_date": "2027-01-01",
+      "league": "NBA",
+      "matchup": "Philadelphia 76ers at Milwaukee Bucks",
+      "market": "Spread",
+      "selection": "Philadelphia 76ers -10.5",
+      "odds_american": -115,
+      "stake": 150,
+      "confidence_1to5": 2,
+      "reason": "Site 76ers -10.5 vs live market -13.",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20270101-02",
+      "placed_at_ct": "2027-01-01 10:41",
+      "game_date": "2027-01-01",
+      "league": "NBA",
+      "matchup": "Philadelphia 76ers at Milwaukee Bucks",
+      "market": "Total",
+      "selection": "Over 225.5",
+      "odds_american": -110,
+      "stake": 150,
+      "confidence_1to5": 2,
+      "reason": "Site 225.5 vs live market 229.5.",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20270101-03",
+      "placed_at_ct": "2027-01-01 10:41",
+      "game_date": "2027-01-01",
+      "league": "NBA",
+      "matchup": "Dallas Mavericks at Houston Rockets",
+      "market": "Spread",
+      "selection": "Dallas Mavericks +16.5",
+      "odds_american": -110,
+      "stake": 150,
+      "confidence_1to5": 2,
+      "reason": "Site Mavericks +16.5 vs live market +13.5.",
+      "status": "open",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "bet_id": "20270101-04",
+      "placed_at_ct": "2027-01-01 10:41",
+      "game_date": "2027-01-01",
+      "league": "NBA",
+      "matchup": "Boston Celtics at Utah Jazz",
+      "market": "Total",
+      "selection": "Over 223.5",
+      "odds_american": -106,
+      "stake": 150,
+      "confidence_1to5": 2,
+      "reason": "Site 223.5 vs live market 225.5.",
+      "status": "open",
+      "payout": null,
+      "profit": null
     }
   ],
-  "updated_at": "2027-01-01T00:51:05Z"
+  "updated_at": "2027-01-01T16:49:48Z"
 }
