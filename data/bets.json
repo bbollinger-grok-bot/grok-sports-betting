@@ -1629,10 +1629,10 @@
       "stake": 150,
       "confidence_1to5": 2,
       "reason": "Site 223.5 vs live market 225.5.",
-      "status": "open",
-      "payout": null,
-      "profit": null
+      "status": "won",
+      "payout": 291.51,
+      "profit": 141.51
     }
   ],
-  "updated_at": "2027-01-02T04:51:27Z"
+  "updated_at": "2027-01-02T05:56:07Z"
 }
